@@ -71,13 +71,9 @@
 - title: Honors and Awards
   type: time_table
   contents:
-    - year: 1921
+    - year: 2026
       items:
-        - Nobel Prize in Physics
-        - Matteucci Medal
-    - year: 2029
-      items:
-        - Max Planck Medal
+        - Winner, Planet Tanager Open Data Competition
 
 - title: Academic Interests
   type: nested_list

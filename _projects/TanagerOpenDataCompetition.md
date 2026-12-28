@@ -8,10 +8,13 @@ category: work
 related_publications: false
 ---
 
+**Winner, Planet Tanager Open Data Competition (2026).** Planet selected SpectralViewer-Tanager as one of three competition winners. [Read the Planet announcement](https://www.planet.com/pulse/meet-the-winners-of-the-tanager-open-data-competition/).
+
 This project turns public Planet Tanager hyperspectral scenes into interpretable mineral mapping products using an open-source workflow based on [Tetracorder](https://github.com/PSI-edu/spectroscopy-tetracorder) and [EMIT-SDS-L2B](https://github.com/emit-sds/emit-sds-l2b). The submission focuses on making hyperspectral data easier to explore through an interactive web app for scientific review and multisensor comparison.
 
 ### Quick Links
 
+- [**Planet winner announcement**](https://www.planet.com/pulse/meet-the-winners-of-the-tanager-open-data-competition/)
 - [**Competition submission repository**](https://github.com/mkemalemil/SpectralViewer-Tanager)
 - [**Live web app**](https://www.esrs.wmich.edu/webmap/SpectralViewer-Tanager/)
 

@@ -70,6 +70,13 @@
   ],
   "awards": [
     {
+      "title": "Winner, Planet Tanager Open Data Competition",
+      "date": "2026-12-10",
+      "awarder": "Planet",
+      "url": "https://www.planet.com/pulse/meet-the-winners-of-the-tanager-open-data-competition/",
+      "summary": "Selected as one of three winners for SpectralViewer-Tanager, a browser-based mineral mapping and multisensor comparison application using EMIT and open Planet Tanager hyperspectral data."
+    },
+    {
       "title": "WMU All-University Graduate Research and Creative Scholar Award",
       "date": "2022-01-01",
       "awarder": "Western Michigan University Faculty Senate",
