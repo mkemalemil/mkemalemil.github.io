@@ -21,7 +21,7 @@ QGMS is an operational, country-scale InSAR monitoring platform for Qatar that t
 ### Project Snapshot
 
 **Funding Agency:** Qatar Ministry of Municipality  
-**Period:** 2024-2025  
+**Period:** 2024-2025
 
 ### Overview
 

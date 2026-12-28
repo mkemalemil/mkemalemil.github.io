@@ -23,7 +23,7 @@ This project evaluates NASA EMIT hyperspectral products for lithologic mapping, 
 
 **Funding Agency:** NASA  
 **Grant Number:** 80NSSC24K0863  
-**Period:** 2024-2027  
+**Period:** 2024-2027
 
 ### Overview
 
